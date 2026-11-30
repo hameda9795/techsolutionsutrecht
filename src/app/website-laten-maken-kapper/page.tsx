@@ -34,7 +34,7 @@ export default async function KapperPage() {
       tagline="Laat je behandelingen, prijzen en sfeer zien. Geef bezoekers een duidelijke route naar contact of je bestaande boekingsomgeving, met vooraf afgesproken inhoud en kosten."
       intro={[
         "Een klant wil weten welke behandelingen je aanbiedt, wat die kosten en hoe een afspraak wordt geregeld. Ik bouw een website voor je kapsalon waarin die informatie bij elkaar staat: je aanbod, eigen foto’s, openingstijden en de volgende stap naar jouw salon.",
-        `Je werkt rechtstreeks met Max in Utrecht-Zuilen. Een WordPress eenpaginawebsite begint bij ${startingPrice} exclusief btw. Eerst bepalen we de inhoud en de afspraakroute. Een eigen boekingsmodule of agenda-integratie is aanvullend werk; de mogelijkheden en eventuele abonnementen staan apart in de offerte.`,
+        `Je werkt rechtstreeks met Hamed (Max) in Utrecht-Zuilen. Een WordPress eenpaginawebsite begint bij ${startingPrice} exclusief btw. Eerst bepalen we de inhoud en de afspraakroute. Een eigen boekingsmodule of agenda-integratie is aanvullend werk; de mogelijkheden en eventuele abonnementen staan apart in de offerte.`,
       ]}
       contactHref={contactHref}
       contactLabel="Bespreek mijn salonwebsite"

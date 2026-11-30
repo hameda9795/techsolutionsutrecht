@@ -42,7 +42,7 @@ export default function CTA() {
 
           {/* Trust Text */}
           <p className="mt-8 text-[var(--color-muted)] text-sm">
-            ✓ Gratis adviesgesprek ✓ Direct contact met Max ✓ Vrijblijvende offerte
+            ✓ Gratis adviesgesprek ✓ Direct contact met Hamed (Max) ✓ Vrijblijvende offerte
           </p>
         </div>
       </div>

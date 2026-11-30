@@ -32,7 +32,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
 
               {/* Subheadline */}
               <p className="text-lg md:text-xl text-[var(--color-muted)] mb-6 leading-relaxed">
-                Ik ben Max, webdesigner in Utrecht-Zuilen. Ik bouw websites voor
+                Ik ben Hamed (Max), webdesigner in Utrecht-Zuilen. Ik bouw websites voor
                 zzp&apos;ers en kleine bedrijven, met een duidelijke presentatie van
                 je diensten en een eenvoudige manier om contact op te nemen.{" "}
                 <strong className="text-[var(--color-ink)]">Ontwerp, inhoud en prijs spreken we vooraf af.</strong>
@@ -88,7 +88,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                 <div className="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 border-2 border-[var(--color-primary)]/20 shadow-md">
                   <img
                     src="/profile.webp"
-                    alt="Max"
+                    alt="Hamed (Max)"
                     width={56}
                     height={56}
                     loading="lazy"
@@ -102,7 +102,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                   <User className="w-8 h-8 text-[var(--color-muted)] hidden m-auto" />
                 </div>
                 <div className="flex-1">
-                  <p className="font-semibold text-[var(--color-ink)] text-sm">Max</p>
+                  <p className="font-semibold text-[var(--color-ink)] text-sm">Hamed (Max)</p>
                   <p className="text-xs text-[var(--color-muted)]">Webdesigner in Utrecht-Zuilen</p>
                 </div>
                 <button 
@@ -122,7 +122,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                   <div className="w-40 h-40 rounded-2xl overflow-hidden flex-shrink-0 border-4 border-[var(--color-bg)] shadow-2xl ring-4 ring-[var(--color-primary)]/10 mb-4">
                     <img
                       src="/profile.webp"
-                      alt="Max - Software Engineer"
+                      alt="Hamed (Max) - Software Engineer"
                       width={160}
                       height={160}
                       loading="lazy"
@@ -136,7 +136,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                     <User className="w-20 h-20 text-[var(--color-muted)] hidden m-auto" />
                   </div>
                   <div className="text-center">
-                    <p className="font-bold text-[var(--color-ink)] text-xl">Max</p>
+                    <p className="font-bold text-[var(--color-ink)] text-xl">Hamed (Max)</p>
                     <p className="text-sm text-[var(--color-muted)]">Webdesigner in Utrecht-Zuilen</p>
                   </div>
                 </div>
@@ -191,7 +191,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                   <div className="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 border-4 border-[var(--color-bg)] shadow-xl ring-4 ring-[var(--color-primary)]/10">
                     <img
                       src="/profile.webp"
-                      alt="Max - Software Engineer"
+                      alt="Hamed (Max) - Software Engineer"
                       width={96}
                       height={96}
                       loading="lazy"
@@ -221,7 +221,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
 
               <div className="prose prose-slate text-[var(--color-muted)] max-w-none">
                 <p className="text-lg mb-4">
-                  Ik ben Max, webdesigner in Utrecht-Zuilen en de persoon achter TechSolutionsUtrecht.
+                  Ik ben Hamed (Max), webdesigner in Utrecht-Zuilen en de persoon achter TechSolutionsUtrecht.
                   Naast mijn studie wiskunde hier in Utrecht heb ik de afgelopen 12 jaar gewerkt aan websites, webshops en online vindbaarheid.
                 </p>
                 

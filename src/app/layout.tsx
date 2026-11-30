@@ -18,8 +18,8 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Website laten maken Utrecht | Snel live, direct contact",
-  description: "Website laten maken in Utrecht met Max, webdesigner in Zuilen. Snel live, direct contact en vooraf heldere afspraken over ontwerp, inhoud en prijs.",
-  authors: [{ name: "Max", url: "https://techsolutionsutrecht.nl/over-ons" }],
+  description: "Website laten maken in Utrecht met Hamed (Max), webdesigner in Zuilen. Snel live, direct contact en vooraf heldere afspraken over ontwerp, inhoud en prijs.",
+  authors: [{ name: "Hamed (Max)", url: "https://techsolutionsutrecht.nl/over-ons" }],
   icons: {
     icon: [
       { url: '/favicon-v2.svg', type: 'image/svg+xml' },
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Website laten maken Utrecht | Snel live, direct contact",
-    description: "Websites voor ondernemers in Utrecht. Direct contact met Max in Zuilen, voorbeelden van mijn werk en een duidelijke offerte voor je website.",
+    description: "Websites voor ondernemers in Utrecht. Direct contact met Hamed (Max) in Zuilen, voorbeelden van mijn werk en een duidelijke offerte voor je website.",
     type: "website",
     locale: "nl_NL",
     url: "https://techsolutionsutrecht.nl",

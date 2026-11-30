@@ -7,7 +7,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 import { absoluteUrl, BUSINESS_ID } from "@/lib/seo";
 
 const title = "Webdesign, webshops en SEO in Utrecht | TechSolutions";
-const description = "Bekijk WordPress websites vanaf €300 excl. btw, WooCommerce, SEO, maatwerk, chatbots en Windows-apps. Duidelijke pakketten en direct contact met Max in Utrecht.";
+const description = "WordPress websites vanaf €300 excl. btw, WooCommerce, SEO, maatwerk, chatbots en Windows-apps. Heldere pakketten, direct contact met Hamed (Max) in Utrecht.";
 export const metadata: Metadata = { title, description, alternates: { canonical: absoluteUrl("/diensten") }, openGraph: { title, description, url: absoluteUrl("/diensten"), type: "website", locale: "nl_NL" }, twitter: { card: "summary_large_image", title, description } };
 const schemas = [
   breadcrumbSchema([{ name: "Home", url: absoluteUrl() }, { name: "Diensten", url: absoluteUrl("/diensten") }]),
@@ -19,7 +19,7 @@ export default function ServicesPage() {
       <header className="package-container package-page-hero">
         <nav className="package-breadcrumb" aria-label="Kruimelpad"><Link href="/">Home</Link><span aria-hidden="true">/</span><span>Diensten</span></nav>
         <h1 className="package-page-title">Een website voor je bedrijf. En de techniek eromheen.</h1>
-        <p className="package-page-intro">Ik ben Max, webdesigner en softwareontwikkelaar in Utrecht-Zuilen. Ik help je met een WordPress website, webshop of een oplossing op maat. Je krijgt vooraf een duidelijke scope en prijs.</p>
+        <p className="package-page-intro">Ik ben Hamed (Max), webdesigner en softwareontwikkelaar in Utrecht-Zuilen. Ik help je met een WordPress website, webshop of een oplossing op maat. Je krijgt vooraf een duidelijke scope en prijs.</p>
         <div className="package-page-actions"><Link href="/prijzen" className="package-button">Vergelijk alle pakketten <ArrowRight size={18} aria-hidden="true" /></Link></div>
       </header>
       <div className="package-container package-services-index">{coreServices.map((service) => <article key={service.id}>

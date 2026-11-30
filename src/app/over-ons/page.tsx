@@ -4,11 +4,11 @@ import Footer from "@/components/Footer";
 import { Award, Users, Zap, TrendingUp, CheckCircle, Linkedin } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Over Max | Webdeveloper & SEO-specialist in Utrecht",
-  description: "Leer Max kennen, webdeveloper in Utrecht-Zuilen met 12+ jaar ervaring. Bekijk zijn werk en aanpak voor WordPress websites, webshops en SEO.",
+  title: "Over Hamed (Max) | Webdeveloper & SEO-specialist in Utrecht",
+  description: "Leer Hamed (Max) kennen, webdeveloper in Utrecht-Zuilen met 12+ jaar ervaring. Bekijk zijn werk en aanpak voor WordPress websites, webshops en SEO.",
   openGraph: {
-    title: "Over Max | Webdeveloper & SEO-specialist in Utrecht",
-    description: "Leer Max kennen - een ervaren webdeveloper met 12+ jaar ervaring in Utrecht. Specialist in websites, webshops en SEO.",
+    title: "Over Hamed (Max) | Webdeveloper & SEO-specialist in Utrecht",
+    description: "Leer Hamed (Max) kennen - een ervaren webdeveloper met 12+ jaar ervaring in Utrecht. Specialist in websites, webshops en SEO.",
     type: "profile",
     locale: "nl_NL",
     url: "https://techsolutionsutrecht.nl/over-ons",
@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Over Max | Webdeveloper & SEO-specialist in Utrecht",
-    description: "Leer Max kennen - een ervaren webdeveloper met 12+ jaar ervaring in Utrecht. Specialist in websites, webshops en SEO.",
+    title: "Over Hamed (Max) | Webdeveloper & SEO-specialist in Utrecht",
+    description: "Leer Hamed (Max) kennen - een ervaren webdeveloper met 12+ jaar ervaring in Utrecht. Specialist in websites, webshops en SEO.",
   },
   alternates: {
     canonical: "https://techsolutionsutrecht.nl/over-ons",
@@ -58,7 +58,7 @@ export default function OverMijPage() {
   const personSchema = {
     "@context": "https://schema.org",
     "@type": "Person",
-    "name": "Max",
+    "name": "Hamed (Max)",
     "jobTitle": "Webdeveloper & SEO Specialist",
     "url": "https://techsolutionsutrecht.nl/over-ons",
     "image": "https://techsolutionsutrecht.nl/profile.webp",
@@ -116,7 +116,7 @@ export default function OverMijPage() {
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-[var(--color-ink)] mt-4 mb-6">
               Hallo, ik ben{" "}
               <span className="text-[var(--color-primary)]">
-                Max
+                Hamed (Max)
               </span>
             </h1>
             <p className="text-xl text-[var(--color-muted)]">
@@ -144,7 +144,7 @@ export default function OverMijPage() {
               
               <div className="space-y-4 text-[var(--color-muted)]">
                 <p>
-                  Ik ben Max, software engineer en de persoon achter TechSolutionsUtrecht. 
+                  Ik ben Hamed (Max), software engineer en de persoon achter TechSolutionsUtrecht. 
                   Naast mijn studie wiskunde hier in Utrecht heb ik de afgelopen 12 jaar gewerkt aan websites, webshops en online vindbaarheid.
                 </p>
                 <p>
@@ -170,7 +170,7 @@ export default function OverMijPage() {
                   <div className="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden border-4 border-white shadow-xl">
                     <img 
                       src="/profile.webp" 
-                      alt="Max" 
+                      alt="Hamed (Max)" 
                       className="w-full h-full object-contain bg-[var(--color-surface)]"
                     />
                   </div>

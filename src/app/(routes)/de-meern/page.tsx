@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Website laten maken De Meern | Webdesigner Leidsche Rijn";
+const title = "Website laten maken De Meern | Vanaf €300, Leidsche Rijn";
 const description =
-  "Website laten maken in De Meern? Webdesigner Max uit Utrecht bouwt je snelle website met een goede SEO-basis. Direct contact en vooraf een vaste prijs.";
+  "Website laten maken in De Meern of Leidsche Rijn? Webdesigner Hamed (Max) bouwt je WordPress website vanaf €300 excl. btw. Vaste prijs, direct contact.";
 
 export const metadata: Metadata = {
   title,

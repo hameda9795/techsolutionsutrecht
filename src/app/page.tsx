@@ -18,10 +18,10 @@ import { faqPageSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Website laten maken Utrecht | Snel live, direct contact",
-  description: "Website laten maken in Utrecht met Max, webdesigner in Zuilen. Snel live, direct contact en vooraf heldere afspraken over ontwerp, inhoud en prijs.",
+  description: "Website laten maken in Utrecht met Hamed (Max), webdesigner in Zuilen. Snel live, direct contact en vooraf heldere afspraken over ontwerp, inhoud en prijs.",
   openGraph: {
     title: "Website laten maken Utrecht | Snel live, direct contact",
-    description: "Werk direct met Max, webdesigner in Utrecht-Zuilen. Een website voor jouw bedrijf, met duidelijke afspraken over ontwerp, inhoud en prijs.",
+    description: "Werk direct met Hamed (Max), webdesigner in Utrecht-Zuilen. Een website voor jouw bedrijf, met duidelijke afspraken over ontwerp, inhoud en prijs.",
     type: "website",
     locale: "nl_NL",
     url: "https://techsolutionsutrecht.nl",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Website laten maken Utrecht | Snel live, direct contact",
-    description: "Werk direct met Max, webdesigner in Utrecht-Zuilen. Bekijk voorbeelden, prijzen en de aanpak voor jouw bedrijfswebsite.",
+    description: "Werk direct met Hamed (Max), webdesigner in Utrecht-Zuilen. Bekijk voorbeelden, prijzen en de aanpak voor jouw bedrijfswebsite.",
   },
   alternates: { canonical: "https://techsolutionsutrecht.nl" },
 };

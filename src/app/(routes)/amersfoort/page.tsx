@@ -4,7 +4,7 @@ import CityPageLayout from "@/components/CityPageLayout";
 
 const title = "Website laten maken Amersfoort | Webdesign & webshops";
 const description =
-  "Website of webshop laten maken in Amersfoort? Webdesigner Max bouwt je WordPress website of WooCommerce webshop. Direct contact en vooraf een vaste prijs.";
+  "Website of webshop laten maken in Amersfoort? Webdesigner Hamed (Max) bouwt je WordPress website of WooCommerce webshop. Direct contact en een vaste prijs.";
 
 export const metadata: Metadata = {
   title,
@@ -57,7 +57,7 @@ export default function AmersfoortPage() {
       city="Amersfoort"
       slug="amersfoort"
       intro={[
-        "Wil je een website of webshop laten maken voor je bedrijf in Amersfoort? Ik ben Max, freelance webdesigner en developer. Ik bouw WordPress-websites en WooCommerce-webshops die snel laden, goed werken op je telefoon en die je zelf kunt bijwerken.",
+        "Wil je een website of webshop laten maken voor je bedrijf in Amersfoort? Ik ben Hamed (Max), freelance webdesigner en developer. Ik bouw WordPress-websites en WooCommerce-webshops die snel laden, goed werken op je telefoon en die je zelf kunt bijwerken.",
         "Je hebt direct contact met mij, van het eerste gesprek tot de oplevering. Er zit geen accountmanager tussen, je kijkt tijdens de bouw mee via previews en je krijgt vooraf een vaste offerte.",
       ]}
       neighbourhoods={["de binnenstad", "Vathorst", "Nieuwland", "Schothorst", "Kattenbroek", "Hoogland", "Hooglanderveen", "Leusden"]}

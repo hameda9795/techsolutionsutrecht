@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Website laten maken Veenendaal | Webdesigner, direct contact";
+const title = "Website laten maken Veenendaal | Webdesign vanaf €300";
 const description =
-  "Website laten maken in Veenendaal? Webdesigner Max bouwt je WordPress website of webshop. Direct contact, voorbeelden van mijn werk en een vaste offerte.";
+  "Webdesigner voor Veenendaal: Hamed (Max) bouwt je WordPress website of webshop. Website vanaf €300 excl. btw, vaste prijs vooraf en voorbeelden van mijn werk.";
 
 export const metadata: Metadata = {
   title,
@@ -45,7 +45,7 @@ export default function VeenendaalPage() {
       city="Veenendaal"
       slug="veenendaal"
       intro={[
-        "Wil je een website laten maken voor je bedrijf in Veenendaal? Ik ben Max, freelance webdesigner en developer uit Utrecht. Ik bouw WordPress-websites en webshops die je zelf kunt bijwerken, op een ontwerpbasis die ik aanpas aan je huisstijl. Je hebt direct contact met mij en krijgt vooraf een vaste offerte.",
+        "Wil je een website laten maken voor je bedrijf in Veenendaal? Ik ben Hamed (Max), freelance webdesigner en developer uit Utrecht. Ik bouw WordPress-websites en webshops die je zelf kunt bijwerken, op een ontwerpbasis die ik aanpas aan je huisstijl. Je hebt direct contact met mij en krijgt vooraf een vaste offerte.",
         <>Bekijk de website die ik voor <Link href="/projecten/13-kant-en-klaar-verbouw" className="underline underline-offset-4">Kant en Klaar Verbouw</Link> heb gebouwd. Dan zie je hoe klanten je werk kunnen bekijken en contact met je kunnen opnemen.</>,
       ]}
       neighbourhoods={["het centrum en de Hoofdstraat", "Veenendaal-Oost", "Veenendaal-West", "bedrijventerrein De Batterijen", "bedrijventerrein Nijverkamp"]}

@@ -4,7 +4,7 @@ import CityPageLayout from "@/components/CityPageLayout";
 
 const title = "Website laten maken Woerden | Webdesign, ook in Harmelen";
 const description =
-  "Website laten maken in Woerden of Harmelen? Webdesigner Max bouwt je WordPress website of webshop en zorgt voor lokale SEO. Direct contact en een vaste prijs.";
+  "Website laten maken in Woerden of Harmelen? Webdesigner Hamed (Max) bouwt je WordPress website of webshop en doet lokale SEO. Direct contact en een vaste prijs.";
 
 export const metadata: Metadata = {
   title,
@@ -58,7 +58,7 @@ export default function WoerdenPage() {
       city="Woerden"
       slug="woerden"
       intro={[
-        "Wil je een website laten maken voor je bedrijf in Woerden? Ik ben Max, freelance webdesigner en developer uit Utrecht. Ik bouw WordPress-websites en webshops die snel laden, goed werken op je telefoon en die je zelf kunt bijwerken.",
+        "Wil je een website laten maken voor je bedrijf in Woerden? Ik ben Hamed (Max), freelance webdesigner en developer uit Utrecht. Ik bouw WordPress-websites en webshops die snel laden, goed werken op je telefoon en die je zelf kunt bijwerken.",
         "Je hebt direct contact met mij, van het eerste gesprek tot de oplevering. Je kijkt tijdens de bouw mee via previews en je krijgt vooraf een vaste offerte.",
       ]}
       neighbourhoods={["de binnenstad", "Snel en Polanen", "Molenvliet", "bedrijventerrein Middelland", "Harmelen", "Kamerik"]}

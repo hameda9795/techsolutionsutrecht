@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Website laten maken Houten | Webdesigner, direct contact";
+const title = "Website laten maken Houten | Webdesigner, vanaf €300";
 const description =
-  "Website laten maken in Houten? Webdesigner en webbouwer Max bouwt je WordPress website of webshop. Direct contact met de developer en vooraf een vaste prijs.";
+  "Website laten maken in Houten? Webdesigner Hamed (Max) bouwt je WordPress website vanaf €300 excl. btw of je webshop. Vaste prijs vooraf, direct contact.";
 
 export const metadata: Metadata = {
   title,
@@ -50,7 +50,7 @@ export default function HoutenPage() {
       city="Houten"
       slug="houten"
       intro={[
-        "Wil je een website laten maken voor je bedrijf in Houten? Ik ben Max, freelance webdesigner en developer uit Utrecht. Ik bouw WordPress-websites en webshops die snel laden, goed werken op je telefoon en die je zelf kunt bijwerken.",
+        "Wil je een website laten maken voor je bedrijf in Houten? Ik ben Hamed (Max), freelance webdesigner en developer uit Utrecht. Ik bouw WordPress-websites en webshops die snel laden, goed werken op je telefoon en die je zelf kunt bijwerken.",
         "Je hebt direct contact met mij, van het eerste gesprek tot de oplevering. Je kijkt tijdens de bouw mee via previews en je krijgt vooraf een vaste offerte.",
       ]}
       neighbourhoods={["Het Rond en het centrum", "Houten-Zuid", "De Slagen", "Schonauwen", "het Castellum"]}

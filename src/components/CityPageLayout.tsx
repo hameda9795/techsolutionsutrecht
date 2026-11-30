@@ -178,11 +178,11 @@ export default function CityPageLayout({
             <div className="grid md:grid-cols-3 gap-6">
               <Link href="/diensten/website-laten-maken" className="group bg-[var(--color-bg)] p-6 rounded-2xl border border-[var(--color-border)] hover:shadow-md transition-shadow">
                 <h3 className="text-xl font-bold text-[var(--color-ink)] mb-2 flex items-center gap-2">Website laten maken <ArrowRight className="w-4 h-4 text-[var(--color-primary)] opacity-0 group-hover:opacity-100 transition-opacity" /></h3>
-                <p className="text-[var(--color-muted)] text-sm">Een professionele, zelf te beheren website die snel laadt en goed scoort in Google.</p>
+                <p className="text-[var(--color-muted)] text-sm">Een snelle WordPress website die je zelf beheert, met basis-SEO. Vanaf €300 excl. btw, vaste prijs vooraf.</p>
               </Link>
               <Link href="/diensten/webshop" className="group bg-[var(--color-bg)] p-6 rounded-2xl border border-[var(--color-border)] hover:shadow-md transition-shadow">
                 <h3 className="text-xl font-bold text-[var(--color-ink)] mb-2 flex items-center gap-2">Webshop <ArrowRight className="w-4 h-4 text-[var(--color-primary)] opacity-0 group-hover:opacity-100 transition-opacity" /></h3>
-                <p className="text-[var(--color-muted)] text-sm">Een complete WooCommerce-webshop met iDEAL en voorraadbeheer, klaar om te verkopen.</p>
+                <p className="text-[var(--color-muted)] text-sm">Een WooCommerce-webshop met iDEAL en voorraadbeheer, klaar om te verkopen. Vanaf €950 excl. btw.</p>
               </Link>
               <Link href="/diensten/seo" className="group bg-[var(--color-bg)] p-6 rounded-2xl border border-[var(--color-border)] hover:shadow-md transition-shadow">
                 <h3 className="text-xl font-bold text-[var(--color-ink)] mb-2 flex items-center gap-2">Hoger in Google <ArrowRight className="w-4 h-4 text-[var(--color-primary)] opacity-0 group-hover:opacity-100 transition-opacity" /></h3>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Website laten maken IJsselstein | Webdesigner & SEO";
+const title = "Website laten maken IJsselstein | Vanaf €300, vaste prijs";
 const description =
-  "Website laten maken in IJsselstein? Webdesigner Max bouwt je website, helpt met hosting en zorgt voor lokale SEO. Direct contact en vooraf heldere afspraken.";
+  "Webdesigner in IJsselstein nodig? Hamed (Max) bouwt je WordPress website vanaf €300 excl. btw, helpt met hosting en lokale SEO. Vaste prijs, direct contact.";
 
 export const metadata: Metadata = {
   title,

@@ -35,7 +35,7 @@ export default function PackageServicePage({ category }: { category: PackageCate
           <Link href="#pakketten" className="package-button">Bekijk pakketten en prijzen <ArrowRight size={18} aria-hidden="true" /></Link>
           <Link href={category === "seo" ? "/contact?pakket=gratis-seo-scan&van=%2Fdiensten%2Fseo" : `/contact?${new URLSearchParams({ dienst: group.subject, van: group.href })}`} className="package-button package-button--outline">{category === "seo" ? "Vraag de gratis SEO scan aan" : "Bespreek je wensen"}</Link>
         </div>
-        <small>Direct contact met Max · Utrecht-Zuilen · Duidelijke afspraken vóór de start</small>
+        <small>Direct contact met Hamed (Max) · Utrecht-Zuilen · Duidelijke afspraken vóór de start</small>
       </div>
       {category === "wordpress" && <nav className="package-container service-related" aria-label="Webdesign in Utrecht en websitekosten">
         <Link href="/">Webdesign in Utrecht: bekijk mijn werk en aanpak</Link>

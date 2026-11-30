@@ -9,7 +9,7 @@ const wpPrices = packageGroups.wordpress.packages.map(p => formatPrice(p.price))
 const maintenancePrice = formatPrice(packageGroups.onderhoud.packages.find(p => p.id === "onderhoud-wordpress")!.price);
 export const metadata: Metadata = {
   title: "Vragen over je website: kosten, planning en beheer",
-  description: "Antwoorden over WordPress-pakketten, extra kosten, planning, eigen beheer, onderhoud en vindbaarheid. Direct contact met Max in Utrecht-Zuilen.",
+  description: "Antwoorden over WordPress-pakketten, extra kosten, planning, eigen beheer, onderhoud en vindbaarheid. Direct contact met Hamed (Max) in Utrecht-Zuilen.",
   alternates: { canonical: url },
 };
 const groups = [
@@ -31,7 +31,7 @@ const groups = [
   { id: "vindbaarheid", title: "Vindbaarheid en samenwerken", questions: [
     { q: "Staat mijn nieuwe website automatisch bovenaan in Google?", a: "Nee. Basis-SEO omvat de afgesproken technische en inhoudelijke inrichting. Google bepaalt of en waar een pagina verschijnt. Search Console helpt indexstatus, zoekopdrachten en klikken te onderzoeken; een sitemap of goede testscore garandeert geen positie.", href: "/blog/website-niet-in-google", link: "Lees het verschil tussen indexeren en ranken" },
     { q: "Hoe zien we of de website aanvragen oplevert?", a: "We spreken af welke contactacties relevant zijn. Vanaf WordPress Business hoort GA4-inrichting met de beschreven contactmeting bij het pakket, met aandacht voor toestemming. Een klik op telefoon of WhatsApp is iets anders dan een bevestigde aanvraag of een klant.", href: "/diensten/seo", link: "Bekijk de aanpak voor SEO en meten" },
-    { q: "Waar kunnen we kennismaken?", a: "Ik ben Max en werk vanuit Utrecht-Zuilen. We kunnen online overleggen of een afspraak maken. Bezoek is op afspraak; vertel vooraf waarover je wilt spreken en welke website je nu hebt.", href: "/", link: "Website laten maken in Utrecht: werk en aanpak" },
+    { q: "Waar kunnen we kennismaken?", a: "Ik ben Hamed (Max) en werk vanuit Utrecht-Zuilen. We kunnen online overleggen of een afspraak maken. Bezoek is op afspraak; vertel vooraf waarover je wilt spreken en welke website je nu hebt.", href: "/", link: "Website laten maken in Utrecht: werk en aanpak" },
   ] },
 ];
 
@@ -43,7 +43,7 @@ export default function FAQPage() {
       <header className="package-container package-page-hero"><nav className="package-breadcrumb" aria-label="Kruimelpad"><Link href="/">Home</Link><span aria-hidden="true">/</span><span>Veelgestelde vragen</span></nav><h1 className="package-page-title">Vragen vóór en na je websiteproject</h1><p className="package-page-intro">Wat hoort bij de prijs, wat moet jij voorbereiden en wie regelt het beheer? Hier vind je de afspraken voor mijn websiteprojecten vanuit Utrecht-Zuilen, met links naar de volledige uitleg.</p></header>
       <nav className="package-container package-jump-links" aria-label="Kies een onderwerp">{groups.map(g => <a key={g.id} href={`#${g.id}`}>{g.title}</a>)}</nav>
       {groups.map(g => <section key={g.id} id={g.id} className="package-container service-faq scroll-mt-28"><h2>{g.title}</h2>{g.questions.map(q => <details key={q.q}><summary>{q.q}</summary><p>{q.a}</p><p><Link href={q.href} className="font-semibold text-[var(--color-primary)] underline underline-offset-4">{q.link}</Link></p></details>)}</section>)}
-      <section className="service-consult"><div className="package-container"><h2>Staat jouw vraag er niet bij?</h2><p>Stuur je vraag en eventueel het adres van je huidige website. Je bespreekt het werk rechtstreeks met degene die de website bouwt.</p><Link href="/contact?van=%2Fveelgestelde-vragen" className="package-button">Neem contact op met Max</Link></div></section>
+      <section className="service-consult"><div className="package-container"><h2>Staat jouw vraag er niet bij?</h2><p>Stuur je vraag en eventueel het adres van je huidige website. Je bespreekt het werk rechtstreeks met degene die de website bouwt.</p><Link href="/contact?van=%2Fveelgestelde-vragen" className="package-button">Neem contact op met Hamed (Max)</Link></div></section>
     </main><Footer />
   </>;
 }
