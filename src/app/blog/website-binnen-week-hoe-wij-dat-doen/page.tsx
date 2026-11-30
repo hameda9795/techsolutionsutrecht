@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: "nl_NL",
     publishedTime: "2025-02-26",
     modifiedTime: "2026-10-15",
-    authors: ["Max"],
+    authors: ["Hamed (Max)"],
   },
 };
 
@@ -29,7 +29,7 @@ const blogPostingSchema = articleSchema({
   url: canonicalUrl,
   datePublished: "2025-02-26",
   dateModified: "2026-10-15",
-  author: "Max",
+  author: "Hamed (Max)",
 });
 
 const processSteps = [

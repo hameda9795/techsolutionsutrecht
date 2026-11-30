@@ -1,14 +1,16 @@
-import { Quote, Star } from "lucide-react";
-import { getGoogleReviewSummary } from "@/lib/google-reviews";
+import { ExternalLink, Quote, Star } from "lucide-react";
+import {
+  googleReviewSummary as summary,
+  googleReviewsProfileUrl,
+} from "@/data/google-reviews";
 
 const dateFormatter = new Intl.DateTimeFormat("nl-NL", {
   month: "long",
   year: "numeric",
 });
 
-export default async function Testimonials() {
-  const summary = await getGoogleReviewSummary();
-  if (!summary) return null;
+export default function Testimonials() {
+  if (summary.reviews.length === 0) return null;
 
   return (
     <section
@@ -38,6 +40,16 @@ export default async function Testimonials() {
             })}{" "}
             van 5 sterren
           </p>
+          <a
+            href={googleReviewsProfileUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-lg px-2 font-semibold text-[var(--color-primary)] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)]"
+          >
+            Bekijk alle reviews op Google
+            <ExternalLink aria-hidden="true" className="h-4 w-4" />
+            <span className="sr-only">(opent in een nieuw tabblad)</span>
+          </a>
         </div>
 
         {/* Testimonials Grid */}

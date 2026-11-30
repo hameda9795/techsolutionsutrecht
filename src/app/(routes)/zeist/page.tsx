@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Website laten maken Zeist | SEO & webdesign, direct contact";
+const title = "Website laten maken Zeist | Webdesign & SEO vanaf €300";
 const description =
-  "Website laten maken of SEO uitbesteden in Zeist? Max bouwt snelle websites en verbetert je vindbaarheid in Zeist. Direct contact en een gratis SEO-scan.";
+  "Website laten maken of beter vindbaar in Zeist? Hamed (Max) bouwt WordPress websites vanaf €300 excl. btw en doet lokale SEO. Gratis SEO-scan, direct contact.";
 
 export const metadata: Metadata = {
   title,

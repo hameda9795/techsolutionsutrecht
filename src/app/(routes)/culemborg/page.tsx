@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Webdesign Culemborg | Website laten maken, direct contact";
+const title = "Webdesign Culemborg | Website laten maken vanaf €300";
 const description =
-  "Webdesign in Culemborg: een WordPress website of webshop die lokaal goed vindbaar is. Direct contact met de developer en vooraf heldere afspraken over prijs.";
+  "Website of webshop laten maken in Culemborg? Webdesigner Hamed (Max) bouwt je WordPress website vanaf €300 excl. btw. Vaste prijs vooraf, direct contact.";
 
 export const metadata: Metadata = {
   title,

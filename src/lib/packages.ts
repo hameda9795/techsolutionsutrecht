@@ -26,7 +26,7 @@ export interface PackageGroup {
 export const packageGroups: Record<PackageCategory, PackageGroup> = {
   wordpress: {
     id: "wordpress", title: "WordPress website laten maken", href: "/diensten/website-laten-maken", subject: "Website laten maken",
-    intro: "Een compacte website of meer ruimte voor je diensten? Kies wat jouw bedrijf nodig heeft. Je werkt rechtstreeks met Max in Utrecht-Zuilen.",
+    intro: "Een compacte website of meer ruimte voor je diensten? Kies wat jouw bedrijf nodig heeft. Je werkt rechtstreeks met Hamed (Max) in Utrecht-Zuilen.",
     shared: "In elk pakket: een WordPress-ontwerpbasis aangepast aan je huisstijl, een mobielvriendelijke website, basis-SEO en uitleg over zelf wijzigen.",
     notes: ["Jij levert teksten, foto’s en logo. Hosting, domein, onderhoud en betaalde licenties zijn apart.", "Google Bedrijfsprofiel: alleen voor geschikte bedrijven. Google verzorgt de verificatie; ik help je met de inrichting."],
     packages: [

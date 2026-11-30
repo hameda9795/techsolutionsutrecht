@@ -28,7 +28,7 @@ export default function RestaurantPage() {
       tagline={`Je menukaart, sfeer en openingstijden op één plek. Geef gasten een duidelijke route naar reserveren. WordPress vanaf ${startingPrice} exclusief btw.`}
       intro={[
         "Wil je een website laten maken voor je restaurant? Ik breng je gerechten, prijzen, eigen foto’s en praktische informatie bij elkaar. Gasten kunnen de menukaart bekijken en zien hoe zij een tafel aanvragen of in je bestaande reserveringssysteem boeken.",
-        "Je werkt rechtstreeks met Max in Utrecht-Zuilen. Voor een restaurant, café of lunchroom bepalen we eerst de inhoud, het beheer van de menukaart en de reserveringsroute. Een technische koppeling, online bestellen of extra taalversies krijgt een aparte begroting. Zo is duidelijk wat bij de basiswebsite hoort.",
+        "Je werkt rechtstreeks met Hamed (Max) in Utrecht-Zuilen. Voor een restaurant, café of lunchroom bepalen we eerst de inhoud, het beheer van de menukaart en de reserveringsroute. Een technische koppeling, online bestellen of extra taalversies krijgt een aparte begroting. Zo is duidelijk wat bij de basiswebsite hoort.",
       ]}
       contactHref={contactHref}
       contactLabel="Bespreek mijn restaurantwebsite"

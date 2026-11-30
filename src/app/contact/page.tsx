@@ -8,7 +8,7 @@ import { isContactSubject } from "@/lib/contact-subjects";
 
 export const metadata: Metadata = {
   title: "Contact | TechSolutionsUtrecht - Utrecht",
-  description: "Bespreek je nieuwe website met Max, webdesigner in Utrecht-Zuilen. Bel, stuur een WhatsApp-bericht of vraag een offerte aan. Bezoek op afspraak.",
+  description: "Bespreek je nieuwe website met Hamed (Max), webdesigner in Utrecht-Zuilen. Bel, stuur een WhatsApp-bericht of vraag een offerte aan. Bezoek op afspraak.",
   alternates: { canonical: "https://techsolutionsutrecht.nl/contact" },
 };
 
@@ -97,7 +97,7 @@ export default async function ContactPage({ searchParams: query }: { searchParam
             </h1>
             <p className="text-[var(--color-muted)] text-lg">
               Vertel wat je wilt bereiken en welke hulp je nodig hebt. Je hebt
-              direct contact met Max en krijgt vooraf een duidelijke offerte.
+              direct contact met Hamed (Max) en krijgt vooraf een duidelijke offerte.
             </p>
           </div>
 

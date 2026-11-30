@@ -5,7 +5,7 @@ import { packageGroups, formatPrice } from "@/lib/packages";
 import { breadcrumbSchema, serviceSchema, faqPageSchema } from "@/lib/schema";
 
 const url = "https://techsolutionsutrecht.nl/website-binnen-week";
-const description = "Website binnen één week nodig? Controleer scope, inhoud, toegang en feedback. Max beoordeelt vooraf of jouw planning haalbaar is.";
+const description = "Website binnen één week nodig? Controleer scope, inhoud, toegang en feedback. Hamed (Max) beoordeelt vooraf of jouw planning haalbaar is.";
 export const metadata: Metadata = {
   title: "Website binnen één week? Controleer de haalbaarheid",
   description, alternates: { canonical: url },
@@ -46,7 +46,7 @@ export default function WebsiteBinnenWeekPage() {
       <section className="package-container service-story"><h2>Wat gebeurt er na je aanvraag?</h2><div><p>Stuur de gewenste datum, de pagina’s en functies, wat er al aan inhoud beschikbaar is en of er een bestaande website is. Ik beoordeel het werk en de beschikbare tijd. Een aanvraag reserveert nog geen plek in de planning.</p><p>Bij een haalbaar traject leggen we scope, prijs, feedbackmomenten, testwerk en oplevering vast. Als het niet past, bespreken we een latere datum of een kleinere eerste oplevering. Een schema van zeven dagen is geen standaardbelofte voor ieder project.</p><Link href="/blog/website-binnen-week-hoe-wij-dat-doen">Lees de fasen van een versneld websiteproject</Link></div></section>
       <section className="package-container service-story"><h2>Prijs en planning zijn twee verschillende afspraken</h2><div><p>De WordPress-pakketten kosten {packageGroups.wordpress.packages.map(p => formatPrice(p.price)).join(", ")} eenmalig exclusief btw. Je levert de inhoud aan; de ontwerpbasis wordt aangepast aan je huisstijl. Online boekingen en andere koppelingen horen niet automatisch bij die bedragen.</p><p>Domein, hosting, onderhoud, licenties en eventueel extra werk komen apart. We bevestigen de werkzaamheden én de planning voordat de opdracht begint.</p><div className="service-related"><Link href="/diensten/website-laten-maken">Vergelijk de WordPress-pakketten en voorwaarden</Link><Link href="/blog/hoe-lang-duurt-website-maken">Wat bepaalt de doorlooptijd van een website?</Link><Link href="/blog/wat-kost-website-laten-maken">Begroot bouw en terugkerende kosten</Link></div></div></section>
       <section className="package-container service-faq"><h2>Veelgestelde vragen over snel opleveren</h2>{faqs.map(faq => <details key={faq.question}><summary>{faq.question}</summary><p>{faq.answer}</p></details>)}</section>
-      <section className="service-consult"><div className="package-container"><h2>Leg je deadline en voorbereiding naast elkaar</h2><p>Je spreekt rechtstreeks met Max vanuit Utrecht-Zuilen. Vertel wat al klaar is en wat nog moet gebeuren, dan kan ik de haalbaarheid beoordelen.</p><Link href="/contact?dienst=Website%20laten%20maken&van=%2Fwebsite-binnen-week" className="package-button">Bespreek je websiteproject</Link></div></section>
+      <section className="service-consult"><div className="package-container"><h2>Leg je deadline en voorbereiding naast elkaar</h2><p>Je spreekt rechtstreeks met Hamed (Max) vanuit Utrecht-Zuilen. Vertel wat al klaar is en wat nog moet gebeuren, dan kan ik de haalbaarheid beoordelen.</p><Link href="/contact?dienst=Website%20laten%20maken&van=%2Fwebsite-binnen-week" className="package-button">Bespreek je websiteproject</Link></div></section>
     </main><Footer />
   </>;
 }

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     locale: "nl_NL",
     publishedTime: "2025-02-26",
     modifiedTime: "2026-09-06",
-    authors: ["Max"],
+    authors: ["Hamed (Max)"],
     images: ["/images/blog/zzp-website.jpg"],
   },
 };
@@ -31,7 +31,7 @@ const blogPostingSchema = articleSchema({
   datePublished: "2025-02-26",
   dateModified: "2026-09-06",
   image: "/images/blog/zzp-website.jpg",
-  author: "Max",
+  author: "Hamed (Max)",
 });
 
 const tips = [
@@ -56,7 +56,7 @@ const tips = [
   {
     number: 4,
     title: "Vergelijk hetzelfde werk",
-    content: `Leg offertes naast elkaar met hetzelfde aantal pagina's, dezelfde functies en dezelfde beheerafspraken. Een bestaande ontwerpbasis vraagt ander werk dan een volledig eigen ontwerp. Vraag ook hoeveel correctierondes zijn inbegrepen en wie de inhoud maakt. Bij TechSolutionsUtrecht werk je rechtstreeks met Max in Utrecht-Zuilen.`,
+    content: `Leg offertes naast elkaar met hetzelfde aantal pagina's, dezelfde functies en dezelfde beheerafspraken. Een bestaande ontwerpbasis vraagt ander werk dan een volledig eigen ontwerp. Vraag ook hoeveel correctierondes zijn inbegrepen en wie de inhoud maakt. Bij TechSolutionsUtrecht werk je rechtstreeks met Hamed (Max) in Utrecht-Zuilen.`,
     saving: "Besparing: betaal voor de juiste scope"
   },
   {

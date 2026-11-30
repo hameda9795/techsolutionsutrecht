@@ -54,7 +54,7 @@ export const localBusinessSchema = {
   },
   "founder": {
     "@type": "Person",
-    "name": "Max",
+    "name": "Hamed (Max)",
     "jobTitle": "Webdeveloper",
     "url": `${SITE_URL}/over-ons`
   },
@@ -161,7 +161,7 @@ export const articleSchema = ({
   datePublished,
   dateModified,
   image,
-  author = "Max"
+  author = "Hamed (Max)"
 }: {
   title: string;
   description: string;

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import CityPageLayout from "@/components/CityPageLayout";
 
-const title = "Website laten maken Vleuten | Webdesigner, direct contact";
+const title = "Website laten maken Vleuten | Webdesigner, vanaf €300";
 const description =
-  "Website laten maken in Vleuten? Webdesigner Max uit Utrecht bouwt je snelle WordPress website of webshop. Direct contact en vooraf heldere afspraken.";
+  "Zzp'er of ondernemer in Vleuten? Hamed (Max), webdesigner uit Zuilen, bouwt je WordPress website vanaf €300 excl. btw. Vaste prijs vooraf en direct contact.";
 
 export const metadata: Metadata = {
   title,

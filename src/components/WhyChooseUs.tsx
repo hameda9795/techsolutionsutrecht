@@ -46,7 +46,7 @@ export default function WhyChooseUs() {
               </span>
             </h2>
             <p className="text-[var(--color-muted)] text-lg mb-8">
-              Ik ben Max, een ervaren webdeveloper die gelooft dat kwaliteit niet duur hoeft te zijn. 
+              Ik ben Hamed (Max), een ervaren webdeveloper die gelooft dat kwaliteit niet duur hoeft te zijn. 
               Met moderne technologie en jarenlange expertise bouw ik websites die jouw bedrijf laten groeien - 
               zonder de hoofdprijs.
             </p>

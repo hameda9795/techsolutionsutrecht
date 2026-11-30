@@ -65,6 +65,6 @@ export function WebsiteChoiceGuide() {
       <div><h3>WordPress</h3><p>Voor een bedrijfswebsite, blog of webshop is WordPress vaak een passende keuze. Je wijzigt zelf teksten en afbeeldingen. Veel functies zijn beschikbaar als plugin.</p><Link href="/diensten/website-laten-maken">Bekijk WordPress-pakketten vanaf €300 <ArrowRight size={17} aria-hidden="true" /></Link></div>
       <div><h3>Zonder WordPress</h3><p>Bij bijzondere interacties of specifieke functies kan een andere technische opbouw passen. Zelf inhoud wijzigen vraagt om een apart CMS. Ontwikkeling en onderhoud worden op de toepassing afgestemd.</p><Link href="/diensten/maatwerk-website">Bekijk maatwerk vanaf €1.500 <ArrowRight size={17} aria-hidden="true" /></Link></div>
     </div>
-    <p className="package-choice-note"><strong>Ook WordPress kan maatwerk zijn.</strong> Geen van beide is automatisch beter voor SEO. Twijfel je? <Link href="/contact">Bespreek je doelen met Max.</Link></p>
+    <p className="package-choice-note"><strong>Ook WordPress kan maatwerk zijn.</strong> Geen van beide is automatisch beter voor SEO. Twijfel je? <Link href="/contact">Bespreek je doelen met Hamed (Max).</Link></p>
   </section>;
 }
