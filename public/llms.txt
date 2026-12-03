@@ -10,7 +10,6 @@ TechSolutionsUtrecht is een eenmanszaak van Max, webdeveloper in Utrecht-Zuilen 
 - [Maatwerk website laten maken](https://techsolutionsutrecht.nl/diensten/maatwerk-website): Zonder WordPress, vanaf €1.500 voor maximaal 3 pagina’s zonder CMS of €2.750 voor maximaal 5 met een eenvoudig CMS. De vaste offerte volgt na de intake.
 - [SEO uitbesteden](https://techsolutionsutrecht.nl/diensten/seo): Gratis korte scan. SEO Start €300 eenmalig; Lokale SEO €250 en SEO Groei €450 per maand, met €300 eenmalige start bij een nieuw traject. Een bruikbare eerdere SEO Start wordt niet dubbel gefactureerd. AI-vindbaarheid check €250 eenmalig; geen vermelding of positie gegarandeerd.
 - [Chatbot laten maken](https://techsolutionsutrecht.nl/diensten/chatbot-laten-maken): Vanaf €650 of €1.250 voor één websitekanaal en één taal. AI-gebruik, hosting en licenties apart.
-- [Maatwerk software laten maken](https://techsolutionsutrecht.nl/diensten/maatwerk-software): Windows-applicaties vanaf €1.500 of €3.000 voor één gebruiker en één afgebakend werkproces, met installatie en broncode. Offerte na het vastleggen van functies.
 - [WordPress onderhoud](https://techsolutionsutrecht.nl/diensten/website-onderhoud): €39 per maand voor WordPress of €69 voor WooCommerce. Hosting, licenties en groot herstelwerk apart.
 - [Prijzen en pakketten](https://techsolutionsutrecht.nl/prijzen): Vergelijk de precieze scope en bijkomende kosten. Hosting, domein, onderhoud en betaalde licenties zijn niet inbegrepen in de bouwprijzen.
 - [Alle diensten](https://techsolutionsutrecht.nl/diensten)

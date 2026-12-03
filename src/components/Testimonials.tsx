@@ -53,7 +53,7 @@ export default function Testimonials() {
         </div>
 
         {/* Testimonials Grid */}
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className={`grid gap-8 ${summary.reviews.length === 2 ? "mx-auto max-w-4xl md:grid-cols-2" : "md:grid-cols-3"}`}>
           {summary.reviews.map((review, index) => (
             <div
               key={review.id}

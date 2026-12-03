@@ -8,7 +8,7 @@ readTime: "5 min"
 category: "Websites"
 image: "/images/blog/diy-vs-professional.jpg"
 slug: "website-maken-of-laten-maken"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Begin bij het werk dat je website moet doen

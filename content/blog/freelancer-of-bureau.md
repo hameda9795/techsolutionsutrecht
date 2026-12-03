@@ -8,7 +8,7 @@ readTime: "3 min"
 category: "Websites"
 image: "/images/blog/freelancer-of-bureau.jpg"
 slug: "freelancer-of-bureau"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Een keuze die meer uitmaakt dan je denkt

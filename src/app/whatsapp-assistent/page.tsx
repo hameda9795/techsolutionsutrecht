@@ -75,6 +75,9 @@ export const metadata: Metadata = {
   description:
     "Baliebot: een AI-assistent op je eigen WhatsApp-nummer die 24/7 klantvragen beantwoordt, afspraken inplant en bestellingen opneemt. Vanaf €30 per maand.",
   alternates: { canonical: pageUrl },
+  // Bewust niet in Google: de site richt zich op webdesign. De pagina blijft
+  // bereikbaar voor bezoekers en via de chatbotpagina.
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Baliebot | WhatsApp AI-assistent voor bedrijven",
     description:

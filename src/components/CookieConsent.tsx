@@ -77,14 +77,16 @@ export default function CookieConsent() {
       {consent === "granted" && <ContactActionTracker />}
 
       {isPanelOpen ? (
+        // Phone: one slim bar at the bottom (text left, two buttons right), so the hero's Offerte button stays in view.
+        // From sm up: the larger card as before.
         <section
           aria-labelledby="cookie-consent-title"
           aria-describedby="cookie-consent-description"
-          className="fixed inset-x-3 bottom-3 z-50 mx-auto max-w-4xl rounded-2xl bg-[var(--color-ink)] p-5 text-[var(--color-bg)] shadow-lg sm:inset-x-6 sm:bottom-6 sm:p-6"
+          className="fixed inset-x-0 bottom-0 z-50 bg-[var(--color-ink)] px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 text-[var(--color-bg)] shadow-lg sm:inset-x-6 sm:bottom-6 sm:mx-auto sm:max-w-4xl sm:rounded-2xl sm:p-6"
           role="dialog"
         >
-          <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-            <div className="flex max-w-2xl items-start gap-4">
+          <div className="flex items-center gap-3 sm:flex-col sm:items-stretch sm:gap-5 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex min-w-0 max-w-2xl flex-1 items-start gap-4">
               <span
                 aria-hidden="true"
                 className="mt-0.5 hidden shrink-0 rounded-full bg-[var(--color-primary)] p-2.5 text-white sm:inline-flex"
@@ -94,17 +96,20 @@ export default function CookieConsent() {
               <div>
                 <h2
                   id="cookie-consent-title"
-                  className="text-lg font-bold tracking-tight text-[var(--color-bg)]"
+                  className="sr-only text-lg font-bold tracking-tight text-[var(--color-bg)] sm:not-sr-only"
                 >
                   Uw privacy, uw keuze
                 </h2>
                 <p
                   id="cookie-consent-description"
-                  className="mt-1.5 max-w-[68ch] text-sm leading-6 text-[color:color-mix(in_oklch,var(--color-bg)_78%,transparent)]"
+                  className="max-w-[68ch] text-xs leading-4 text-[color:color-mix(in_oklch,var(--color-bg)_78%,transparent)] sm:mt-1.5 sm:text-sm sm:leading-6"
                 >
-                  We gebruiken alleen analytische cookies om te begrijpen hoe de website
-                  wordt gebruikt. Google Analytics start pas nadat u toestemming geeft.
-                  Lees meer in ons{" "}
+                  <span className="sm:hidden">Mogen we analytische cookies gebruiken? Zie ons{" "}</span>
+                  <span className="hidden sm:inline">
+                    We gebruiken alleen analytische cookies om te begrijpen hoe de website
+                    wordt gebruikt. Google Analytics start pas nadat u toestemming geeft.
+                    Lees meer in ons{" "}
+                  </span>
                   <Link
                     className="font-semibold text-[var(--color-bg)] underline decoration-[var(--color-primary-light)] underline-offset-4 hover:decoration-[var(--color-bg)]"
                     href="/privacy"
@@ -116,34 +121,41 @@ export default function CookieConsent() {
               </div>
             </div>
 
-            <div className="flex shrink-0 flex-col-reverse gap-2 sm:flex-row">
+            <div className="flex shrink-0 gap-2">
               <button
-                className="min-h-11 rounded-lg px-5 py-2.5 text-sm font-semibold text-[var(--color-bg)] outline-none ring-1 ring-inset ring-[color:color-mix(in_oklch,var(--color-bg)_35%,transparent)] transition-colors hover:bg-[color:color-mix(in_oklch,var(--color-bg)_10%,transparent)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary-light)]"
+                className="min-h-11 rounded-lg px-3 py-2 text-[13px] font-semibold sm:px-5 sm:py-2.5 sm:text-sm text-[var(--color-bg)] outline-none ring-1 ring-inset ring-[color:color-mix(in_oklch,var(--color-bg)_35%,transparent)] transition-colors hover:bg-[color:color-mix(in_oklch,var(--color-bg)_10%,transparent)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary-light)]"
                 onClick={() => saveChoice("denied")}
                 type="button"
               >
-                Alleen noodzakelijk
+                <span className="sm:hidden">Weigeren</span>
+                <span className="hidden sm:inline">Alleen noodzakelijk</span>
               </button>
               <button
-                className="min-h-11 rounded-lg bg-[var(--color-primary)] px-5 py-2.5 text-sm font-semibold text-white outline-none transition-colors hover:bg-[var(--color-primary-dark)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary-light)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-ink)]"
+                className="min-h-11 rounded-lg bg-[var(--color-primary)] px-3 py-2 text-[13px] font-semibold sm:px-5 sm:py-2.5 sm:text-sm text-white outline-none transition-colors hover:bg-[var(--color-primary-dark)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary-light)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-ink)]"
                 onClick={() => saveChoice("granted")}
                 type="button"
               >
-                Analytics accepteren
+                <span className="sm:hidden">Accepteren</span>
+                <span className="hidden sm:inline">Analytics accepteren</span>
               </button>
             </div>
           </div>
         </section>
       ) : (
-        <button
-          aria-label="Cookie-instellingen wijzigen"
-          className="fixed bottom-4 left-4 z-40 inline-flex min-h-10 items-center gap-2 rounded-full bg-[var(--color-ink)] px-3.5 py-2 text-xs font-semibold text-[var(--color-bg)] shadow-md outline-none transition-transform hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-[var(--color-primary)] focus-visible:ring-offset-2 motion-reduce:transform-none"
-          onClick={() => setIsPanelOpen(true)}
-          type="button"
-        >
-          <Cookie aria-hidden="true" size={16} />
-          Cookie-instellingen
-        </button>
+        // The button sits in the page flow under the footer (same dark band), so it never floats over a button.
+        <div className="bg-[var(--color-ink)]">
+          <div className="mx-auto max-w-6xl px-6 pb-8 pt-2">
+            <button
+              aria-label="Cookie-instellingen wijzigen"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full bg-[var(--color-ink)] px-4 py-2 text-xs font-semibold text-[var(--color-bg)] outline-none ring-1 ring-inset ring-[color:color-mix(in_oklch,var(--color-bg)_35%,transparent)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
+              onClick={() => setIsPanelOpen(true)}
+              type="button"
+            >
+              <Cookie aria-hidden="true" size={16} />
+              Cookie-instellingen
+            </button>
+          </div>
+        </div>
       )}
     </>
   );

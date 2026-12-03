@@ -62,9 +62,8 @@ const nextConfig = {
       { source: "/portfolio/", destination: "/projecten", permanent: true },
       { source: "/portfolio/:path*", destination: "/projecten", permanent: true },
 
-      // Old services section -> current diensten/reparaties
+      // Old services section -> current diensten (repair URLs return 410 in middleware)
       { source: "/services", destination: "/diensten", permanent: true },
-      { source: "/services/repair", destination: "/reparaties", permanent: true },
       { source: "/services/web-design", destination: "/diensten", permanent: true },
       { source: "/services/software", destination: "/diensten", permanent: true },
 
@@ -111,8 +110,6 @@ const nextConfig = {
       { source: "/afspraak", destination: "/contact", permanent: true },
       { source: "/afspraak/", destination: "/contact", permanent: true },
 
-      // Old repair landing page -> current reparaties
-      { source: "/reparatie-service", destination: "/reparaties", permanent: true },
 
       // Old legal/privacy pages -> current privacy page
       { source: "/terms", destination: "/privacy", permanent: true },
@@ -130,11 +127,6 @@ const nextConfig = {
       { source: "/goedkope-website-laten-maken", destination: "/diensten/website-laten-maken", permanent: true },
       { source: "/goedkope-website-laten-maken/", destination: "/diensten/website-laten-maken", permanent: true },
 
-      // Retired blog posts, still indexed by Google -> closest current equivalent
-      { source: "/blog/computer-traag-oorzaken-en-oplossingen-voor-hardware-software-problemen", destination: "/reparaties/computer", permanent: true },
-      { source: "/blog/computer-traag-oorzaken-en-oplossingen-voor-hardware-software-problemen/", destination: "/reparaties/computer", permanent: true },
-      { source: "/blog/laptop-repareren-of-nieuwe-kopen-5-dingen-waar-je-op-moet-letten", destination: "/reparaties/laptop", permanent: true },
-      { source: "/blog/laptop-repareren-of-nieuwe-kopen-5-dingen-waar-je-op-moet-letten/", destination: "/reparaties/laptop", permanent: true },
 
       // Nog steeds 404 volgens Search Console (validatie mislukt op 11-07-2026).
       // Deze drie oude blogs werden nog gecrawld maar hadden geen redirect.

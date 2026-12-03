@@ -8,7 +8,7 @@ readTime: "5 min"
 category: "SEO & onderhoud"
 image: "/images/blog/lokale-seo.jpg"
 slug: "lokale-seo-utrecht"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Begin bij de klant die je wilt bereiken

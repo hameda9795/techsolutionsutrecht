@@ -167,11 +167,11 @@ export default function OverMijPage() {
             <div className="relative">
               <div className="aspect-[4/3] rounded-2xl bg-[var(--color-primary)]/10 flex items-center justify-center">
                 <div className="text-center">
-                  <div className="w-32 h-32 mx-auto mb-4 rounded-2xl overflow-hidden border-4 border-white shadow-xl">
+                  <div className="w-32 h-[158px] mx-auto mb-4 rounded-2xl overflow-hidden border-4 border-white shadow-xl">
                     <img 
                       src="/profile.webp" 
                       alt="Hamed (Max)" 
-                      className="w-full h-full object-contain bg-[var(--color-surface)]"
+                      className="w-full h-full object-cover"
                     />
                   </div>
                   <div className="text-6xl font-extrabold text-[var(--color-primary)]">

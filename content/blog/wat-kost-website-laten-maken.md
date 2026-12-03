@@ -8,7 +8,7 @@ readTime: "10 min"
 category: "Websites"
 image: "/images/blog/website-kosten.jpg"
 slug: "wat-kost-website-laten-maken"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Wat kost een website laten maken? Het korte antwoord

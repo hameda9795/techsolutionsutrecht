@@ -3,6 +3,10 @@
 import Link from "next/link";
 import { ArrowRight, Check, User } from "lucide-react";
 import { useState } from "react";
+import { googleReviewSummary } from "@/data/google-reviews";
+
+// Google-score as shown on the profile, written the Dutch way (5,0).
+const googleRating = googleReviewSummary.averageRating.toFixed(1).replace(".", ",");
 
 export default function Hero({ hasLocalProject = false }: { hasLocalProject?: boolean }) {
   const [isProfileOpen, setIsProfileOpen] = useState(false);
@@ -14,10 +18,11 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
           <div className="grid lg:grid-cols-5 gap-8 lg:gap-12 items-start">
             
             {/* Left Content - 60% */}
-            <div className="lg:col-span-3 max-w-2xl">
-              
+            {/* Flex column: on mobile the CTA buttons follow the intro, on lg (order) they keep their old spot after the price line */}
+            <div className="lg:col-span-3 max-w-2xl flex flex-col">
+
               {/* Availability Badge */}
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-6">
+              <div className="self-start inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[var(--color-primary)]/10 text-[var(--color-primary)] text-sm font-medium mb-6">
                 <span className="w-2 h-2 rounded-full bg-[var(--color-primary)] animate-pulse" />
                 Beschikbaar voor nieuwe projecten
               </div>
@@ -38,6 +43,25 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                 <strong className="text-[var(--color-ink)]">Ontwerp, inhoud en prijs spreken we vooraf af.</strong>
               </p>
 
+              {/* CTA Buttons: mobile = offerte primary, WhatsApp secondary; lg keeps the original look and position */}
+              <div className="flex flex-col sm:flex-row gap-4 mb-8 lg:order-1">
+                <Link
+                  href="/contact?dienst=Website%20laten%20maken&van=%2F"
+                  className="inline-flex items-center justify-center gap-2 bg-[var(--color-primary)] text-white border-2 border-[var(--color-primary)] px-8 py-4 rounded-xl font-semibold hover:bg-[var(--color-primary-dark)] transition-colors shadow-lg shadow-[var(--color-primary)]/30 lg:bg-[var(--color-bg)] lg:text-[var(--color-ink)] lg:border-[var(--color-border)] lg:shadow-none lg:hover:bg-[var(--color-surface)]"
+                >
+                  Offerte voor je website
+                </Link>
+                <a
+                  href="https://wa.me/31625518708"
+                  className="inline-flex items-center justify-center gap-2 bg-[var(--color-bg)] text-[var(--color-ink)] border-2 border-[#25D366] px-8 py-4 rounded-xl font-semibold hover:bg-[var(--color-surface)] transition-colors lg:order-first lg:border-0 lg:bg-[#25D366] lg:text-white lg:hover:bg-[#128C7E] lg:shadow-lg lg:shadow-[#25D366]/30"
+                >
+                  <svg className="w-5 h-5 text-[#128C7E] lg:text-current" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                  </svg>
+                  WhatsApp direct
+                </a>
+              </div>
+
               {/* Trust Badges - Replacing testimonials */}
               <div className="flex flex-wrap gap-3 mb-8">
                 <div className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[var(--color-success)]/10 border border-[var(--color-success)]/20">
@@ -56,26 +80,7 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
 
               <p className="mb-6 text-lg font-semibold text-[var(--color-ink)]">WordPress vanaf €300 excl. btw · 1 pagina met basis-SEO. <Link href="#website-prijzen" className="text-[var(--color-primary)] underline underline-offset-4">Vergelijk de pakketten</Link></p>
 
-              {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <a 
-                  href="https://wa.me/31625518708"
-                  className="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white px-8 py-4 rounded-xl font-semibold hover:bg-[#128C7E] transition-colors shadow-lg shadow-[#25D366]/30"
-                >
-                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-                  </svg>
-                  WhatsApp direct
-                </a>
-                <Link 
-                  href="/contact?dienst=Website%20laten%20maken&van=%2F"
-                  className="inline-flex items-center justify-center gap-2 bg-[var(--color-bg)] text-[var(--color-ink)] border-2 border-[var(--color-border)] px-8 py-4 rounded-xl font-semibold hover:bg-[var(--color-surface)] transition-colors"
-                >
-                  Offerte voor je website
-                </Link>
-              </div>
-
-              <nav aria-label="Op deze pagina" className="mb-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-[var(--color-primary)]">
+              <nav aria-label="Op deze pagina" className="lg:order-2 mb-8 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-[var(--color-primary)]">
                 <Link href="#website-prijzen" className="underline underline-offset-4">Websiteprijzen</Link>
                 <Link href={hasLocalProject ? "#werk-in-utrecht" : "#website-voorbeelden"} className="underline underline-offset-4">
                   {hasLocalProject ? "Werk voor een Utrechtse praktijk" : "Websitevoorbeelden"}
@@ -85,15 +90,15 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
 
               {/* Mobile: Wie ben ik button with profile picture */}
               <div className="lg:hidden flex items-center gap-4 bg-[var(--color-bg)]/80 backdrop-blur border border-[var(--color-border)] px-4 py-3 rounded-xl">
-                <div className="w-14 h-14 rounded-xl overflow-hidden flex-shrink-0 border-2 border-[var(--color-primary)]/20 shadow-md">
+                <div className="w-14 h-[69px] rounded-xl overflow-hidden flex-shrink-0 border-2 border-[var(--color-primary)]/20 shadow-md">
                   <img
                     src="/profile.webp"
                     alt="Hamed (Max)"
                     width={56}
-                    height={56}
+                    height={69}
                     loading="lazy"
                     decoding="async"
-                    className="w-full h-full object-contain bg-[var(--color-surface)]"
+                    className="w-full h-full object-cover"
                     onError={(e) => {
                       e.currentTarget.style.display = 'none';
                       e.currentTarget.nextElementSibling?.classList.remove('hidden');
@@ -119,15 +124,15 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
               <div className="bg-[var(--color-bg)]/90 backdrop-blur-sm border border-[var(--color-border)] rounded-2xl p-6 shadow-xl sticky top-24">
                 
                 <div className="flex flex-col items-center mb-6">
-                  <div className="w-40 h-40 rounded-2xl overflow-hidden flex-shrink-0 border-4 border-[var(--color-bg)] shadow-2xl ring-4 ring-[var(--color-primary)]/10 mb-4">
+                  <div className="w-40 h-[198px] rounded-2xl overflow-hidden flex-shrink-0 border-4 border-[var(--color-bg)] shadow-2xl ring-4 ring-[var(--color-primary)]/10 mb-4">
                     <img
                       src="/profile.webp"
                       alt="Hamed (Max) - Software Engineer"
                       width={160}
-                      height={160}
+                      height={198}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-full object-contain bg-[var(--color-surface)]"
+                      className="w-full h-full object-cover"
                       onError={(e) => {
                         e.currentTarget.style.display = 'none';
                         e.currentTarget.nextElementSibling?.classList.remove('hidden');
@@ -163,8 +168,8 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                     <div className="text-xs text-[var(--color-muted)]">jaar</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-lg font-bold text-[var(--color-primary)]">20+</div>
-                    <div className="text-xs text-[var(--color-muted)]">klanten</div>
+                    <div className="text-lg font-bold text-[var(--color-primary)]">{googleRating}</div>
+                    <div className="text-xs text-[var(--color-muted)]">op Google</div>
                   </div>
                   <div className="text-center">
                     <div className="text-lg font-bold text-[var(--color-primary)]">Zuilen</div>
@@ -188,15 +193,15 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
             <div className="p-8">
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-4">
-                  <div className="w-24 h-24 rounded-2xl overflow-hidden flex-shrink-0 border-4 border-[var(--color-bg)] shadow-xl ring-4 ring-[var(--color-primary)]/10">
+                  <div className="w-24 h-[118px] rounded-2xl overflow-hidden flex-shrink-0 border-4 border-[var(--color-bg)] shadow-xl ring-4 ring-[var(--color-primary)]/10">
                     <img
                       src="/profile.webp"
                       alt="Hamed (Max) - Software Engineer"
                       width={96}
-                      height={96}
+                      height={118}
                       loading="lazy"
                       decoding="async"
-                      className="w-full h-full object-contain bg-[var(--color-surface)]"
+                      className="w-full h-full object-cover"
                       onError={(e) => {
                         e.currentTarget.style.display = 'none';
                         e.currentTarget.nextElementSibling?.classList.remove('hidden');
@@ -257,8 +262,8 @@ export default function Hero({ hasLocalProject = false }: { hasLocalProject?: bo
                   <div className="text-sm text-[var(--color-muted)]">jaar ervaring</div>
                 </div>
                 <div className="text-center p-4 bg-[var(--color-surface)] rounded-lg">
-                  <div className="text-3xl font-bold text-[var(--color-primary)]">20+</div>
-                  <div className="text-sm text-[var(--color-muted)]">tevreden klanten</div>
+                  <div className="text-3xl font-bold text-[var(--color-primary)]">{googleRating}</div>
+                  <div className="text-sm text-[var(--color-muted)]">op Google ({googleReviewSummary.totalReviewCount} reviews)</div>
                 </div>
                 <div className="text-center p-4 bg-[var(--color-surface)] rounded-lg">
                   <div className="text-3xl font-bold text-[var(--color-primary)]">100%</div>

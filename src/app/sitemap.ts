@@ -13,7 +13,7 @@ const siteContentUpdatedAt = new Date("2026-08-16");
 
 // Only pages with substantive content changes in this release get a new date.
 const rankingContentUpdatedAt: Record<string, Date> = Object.fromEntries(
-  ["", "/blog", "/projecten", "/contact", "/diensten", "/diensten/website-laten-maken", "/diensten/webshop", "/diensten/seo", "/diensten/website-onderhoud", "/prijzen", "/diensten/maatwerk-website", "/diensten/chatbot-laten-maken", "/diensten/maatwerk-software", "/zzp-website-laten-maken", "/de-meern", "/veelgestelde-vragen", "/blog/website-laten-maken", "/blog/zzp-website-5-tips-geld-besparen"]
+  ["", "/blog", "/projecten", "/contact", "/diensten", "/diensten/website-laten-maken", "/diensten/webshop", "/diensten/seo", "/diensten/website-onderhoud", "/prijzen", "/diensten/maatwerk-website", "/diensten/chatbot-laten-maken", "/zzp-website-laten-maken", "/de-meern", "/veelgestelde-vragen", "/blog/website-laten-maken", "/blog/zzp-website-5-tips-geld-besparen"]
     .map((pathname) => [`${baseUrl}${pathname}`, new Date("2026-09-06")]),
 );
 
@@ -24,7 +24,7 @@ for (const pathname of ["", "/diensten/website-laten-maken", "/diensten/webshop"
 }
 
 // Scope, planning and discovery corrections from the full URL Inspection review.
-for (const pathname of ["/website-binnen-week", "/veelgestelde-vragen", "/website-laten-maken-kapper", "/website-laten-maken-restaurant", "/website-laten-maken-coach", "/zeist", "/diensten/whatsapp-automatisering", "/zzp-website-laten-maken"]) {
+for (const pathname of ["/website-binnen-week", "/veelgestelde-vragen", "/website-laten-maken-kapper", "/website-laten-maken-restaurant", "/website-laten-maken-coach", "/zeist", "/zzp-website-laten-maken"]) {
   rankingContentUpdatedAt[`${baseUrl}${pathname}`] = new Date("2026-10-15");
 }
 
@@ -46,8 +46,6 @@ for (const pathname of ["", "/diensten/seo", "/diensten/website-laten-maken", "/
 
 const staticBlogLastModified: Record<string, Date> = {
   [`${baseUrl}/blog/website-laten-maken`]: new Date("2026-08-16"),
-  [`${baseUrl}/blog/laptop-start-niet-op-5-oplossingen`]: new Date("2026-07-18"),
-  [`${baseUrl}/blog/macbook-waterschade-wat-te-doen`]: new Date("2026-07-18"),
   [`${baseUrl}/blog/zzp-website-5-tips-geld-besparen`]: new Date("2026-07-18"),
   [`${baseUrl}/blog/website-binnen-week-hoe-wij-dat-doen`]: new Date("2026-10-15"),
 };
@@ -72,7 +70,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
-    ...["/prijzen", "/diensten/maatwerk-website", "/diensten/chatbot-laten-maken", "/diensten/maatwerk-software"].map((pathname) => ({
+    ...["/prijzen", "/diensten/maatwerk-website", "/diensten/chatbot-laten-maken"].map((pathname) => ({
       url: `${baseUrl}${pathname}`,
       lastModified: new Date("2026-09-06"),
       changeFrequency: "monthly" as const,
@@ -175,48 +173,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     },
     {
-      url: `${baseUrl}/reparaties`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/reparaties/laptop`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/reparaties/computer`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/reparaties/mac`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/reparaties/telefoon`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/reparaties/ipad`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/reparaties/tablet`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
       url: `${baseUrl}/zzp-website-laten-maken`,
       lastModified: siteContentUpdatedAt,
       changeFrequency: "monthly",
@@ -239,18 +195,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: siteContentUpdatedAt,
       changeFrequency: "monthly",
       priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/diensten/whatsapp-automatisering`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/whatsapp-assistent`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "weekly",
-      priority: 0.9,
     },
     {
       url: `${baseUrl}/website-binnen-week`,
@@ -304,18 +248,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.8,
     },
     // Legacy blog posts (keep for SEO)
-    {
-      url: `${baseUrl}/blog/laptop-start-niet-op-5-oplossingen`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/blog/macbook-waterschade-wat-te-doen`,
-      lastModified: siteContentUpdatedAt,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
     {
       url: `${baseUrl}/blog/zzp-website-5-tips-geld-besparen`,
       lastModified: siteContentUpdatedAt,

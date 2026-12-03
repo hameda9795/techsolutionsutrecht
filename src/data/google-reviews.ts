@@ -42,13 +42,16 @@ export const googleReviewSummary = {
         "Ik ben erg tevreden over Hamed. Hij verzorgt het onderhoud van mijn website. Hij werkt nauwkeurig en zorgt ervoor dat alles op tijd en goed wordt uitgevoerd.",
       date: "2026-07-21",
     },
-    {
+    // De review van Ahmad King (22-07-2026, 5 sterren) staat op Google, maar gaat
+    // over IT-service van "het team". Die past niet bij de webdesign-eenmanszaak
+    // van nu, dus hij telt mee in totalReviewCount maar wordt hier niet getoond.
+    /* {
       id: "ahmad-king",
       author: "Ahmad King",
       rating: 5,
       comment:
         "Zeer tevreden over de service van TechSolutionsUtrecht! Het team is vriendelijk, professioneel en denkt echt met je mee. Alles werd snel en vakkundig opgelost. Ik kan dit bedrijf zeker aanbevelen aan iedereen die op zoek is naar betrouwbare IT-service. Bedankt!",
       date: "2026-07-22",
-    },
+    }, */
   ] satisfies StaticGoogleReview[],
 };

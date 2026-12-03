@@ -8,7 +8,7 @@ readTime: "5 min"
 category: "Websites"
 image: "/images/blog/zzp-website.jpg"
 slug: "zzp-website-laten-maken"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Wat moet jouw eerste website duidelijk maken?

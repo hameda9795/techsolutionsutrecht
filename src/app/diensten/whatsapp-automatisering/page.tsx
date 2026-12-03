@@ -84,6 +84,9 @@ export const metadata: Metadata = {
   description:
     "Automatiseer WhatsApp-berichten en terugkerende bedrijfstaken vanaf €450. Koppel je website, e-mail en bestaande systemen in één praktische workflow.",
   alternates: { canonical: pageUrl },
+  // Bewust niet in Google: de site richt zich op webdesign. De pagina blijft
+  // bereikbaar voor bezoekers en via de chatbotpagina.
+  robots: { index: false, follow: true },
   openGraph: {
     title: "WhatsApp Automatisering Utrecht vanaf €450 | TechSolutions",
     description:

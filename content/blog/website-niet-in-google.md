@@ -8,7 +8,7 @@ readTime: "4 min"
 category: "SEO & onderhoud"
 image: "/images/blog/lokale-seo.jpg"
 slug: "website-niet-in-google"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Niet geïndexeerd of moeilijk te vinden?

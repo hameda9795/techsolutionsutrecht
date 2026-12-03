@@ -25,12 +25,10 @@ const footerLinks = {
     { href: "/zzp-website-laten-maken", label: "Website voor ZZP'ers" },
     { href: "/blog", label: "Blog" },
     { href: "/veelgestelde-vragen", label: "FAQ" },
-    { href: "/reparaties", label: "Apparaatreparaties" },
     { href: "/contact", label: "Contact" },
   ],
   legal: [
     { href: "/privacy", label: "Privacy Policy" },
-    { href: "#", label: "KvK: 99202301" },
   ],
   regio: [
     { href: "/", label: "Utrecht" },
@@ -205,7 +203,7 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-[var(--color-border)] flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
-          <p>© 2025 TechSolutionsUtrecht • KvK: 99202301</p>
+          <p>© {new Date().getFullYear()} TechSolutionsUtrecht • KvK: 99202301</p>
           
           <div className="flex items-center gap-6">
             {footerLinks.legal.map((link) => (

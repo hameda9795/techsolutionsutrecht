@@ -8,7 +8,7 @@ readTime: "4 min"
 category: "Websites"
 image: "/images/blog/hoe-lang-duurt-website-maken.jpg"
 slug: "hoe-lang-duurt-website-maken"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## De eerlijke samenvatting

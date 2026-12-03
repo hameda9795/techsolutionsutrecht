@@ -8,7 +8,7 @@ readTime: "3 min"
 category: "Websites"
 image: "/images/blog/5-fouten-zzp-website.jpg"
 slug: "5-fouten-zzp-website"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Je website is je hardst werkende medewerker

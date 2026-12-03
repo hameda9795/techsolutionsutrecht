@@ -8,7 +8,7 @@ readTime: "4 min"
 category: "Websites"
 image: "/images/blog/wordpress-of-maatwerk.jpg"
 slug: "wordpress-of-maatwerk"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## De techniek volgt uit je doelen

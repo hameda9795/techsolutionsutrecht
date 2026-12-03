@@ -8,7 +8,7 @@ readTime: "5 min"
 category: "Chatbots"
 image: "/images/blog/ai-chatbot.jpg"
 slug: "ai-chatbot-implementeren"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Wanneer helpt een chatbot op je website?

@@ -8,12 +8,12 @@ import type { ReactNode } from "react";
 import { packageGroups, formatPrice } from "@/lib/packages";
 
 export const metadata: Metadata = {
-  title: "Website Laten Maken: Praktische Checklist voor Ondernemers",
+  title: "Checklist nieuwe bedrijfswebsite: zo bereid je je voor",
   description: "Gebruik deze praktische checklist voor een nieuwe bedrijfswebsite: doelen, inhoud, techniek, planning, eigendom en vragen voor je webdeveloper.",
   keywords: ["website laten maken checklist", "bedrijfswebsite laten maken", "website offerte checklist", "website laten maken ZZP"],
   alternates: { canonical: "https://techsolutionsutrecht.nl/blog/website-laten-maken" },
   openGraph: {
-    title: "Website Laten Maken: Praktische Checklist voor Ondernemers",
+    title: "Checklist nieuwe bedrijfswebsite: zo bereid je je voor",
     description: "Een praktische checklist voor doelen, inhoud, techniek, planning en eigendom van je nieuwe bedrijfswebsite.",
     type: "article",
     locale: "nl_NL",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Website Laten Maken: Praktische Checklist voor Ondernemers",
+    title: "Checklist nieuwe bedrijfswebsite: zo bereid je je voor",
     description: "Een praktische checklist voor doelen, inhoud, techniek, planning en eigendom van je nieuwe bedrijfswebsite.",
     images: ["https://techsolutionsutrecht.nl/images/blog/website-laten-maken.svg"],
   },
@@ -160,7 +160,7 @@ export default function WebsiteLatenMakenBlogPost() {
   const dateModified = "2026-09-06";
 
   const jsonLd = articleSchema({
-    title: "Website Laten Maken: Praktische Checklist voor Ondernemers",
+    title: "Checklist nieuwe bedrijfswebsite: zo bereid je je voor",
     description: "Een praktische checklist voor doelen, inhoud, techniek, planning en eigendom van je nieuwe bedrijfswebsite.",
     url: canonicalUrl,
     datePublished,
@@ -172,7 +172,7 @@ export default function WebsiteLatenMakenBlogPost() {
   const breadcrumbJsonLd = breadcrumbSchema([
     { name: "Home", url: "https://techsolutionsutrecht.nl" },
     { name: "Blog", url: "https://techsolutionsutrecht.nl/blog" },
-    { name: "Website Laten Maken: Praktische Checklist voor Ondernemers", url: canonicalUrl },
+    { name: "Checklist nieuwe bedrijfswebsite: zo bereid je je voor", url: canonicalUrl },
   ]);
 
   const faqJsonLd = faqPageSchema(faqs);
@@ -235,8 +235,8 @@ export default function WebsiteLatenMakenBlogPost() {
 
             {/* Title */}
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[var(--color-ink)] mb-6">
-              Website Laten Maken:{" "}
-              <span className="text-[var(--color-primary)]">Praktische Checklist voor Ondernemers</span>
+              Checklist nieuwe bedrijfswebsite:{" "}
+              <span className="text-[var(--color-primary)]">zo bereid je je voor</span>
             </h1>
 
             {/* Meta */}

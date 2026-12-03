@@ -8,7 +8,7 @@ readTime: "4 min"
 category: "SEO & onderhoud"
 image: "/images/blog/website-sneller-maken-pagespeed.jpg"
 slug: "website-sneller-maken-pagespeed"
-author: "Max"
+author: "Hamed (Max)"
 ---
 
 ## Waarom snelheid geld waard is

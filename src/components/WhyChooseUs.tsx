@@ -1,6 +1,7 @@
 "use client";
 
 import { Award, Users, Zap, TrendingUp } from "lucide-react";
+import { googleReviewSummary } from "@/data/google-reviews";
 
 const features = [
   {
@@ -90,8 +91,8 @@ export default function WhyChooseUs() {
 
               <div className="mt-8 grid grid-cols-2 gap-4">
                 <div className="text-center p-4 bg-[var(--color-bg)] rounded-xl border border-[var(--color-border)]">
-                  <div className="text-2xl font-bold text-[var(--color-primary)]">20+</div>
-                  <div className="text-sm text-[var(--color-muted)]">Tevreden klanten</div>
+                  <div className="text-2xl font-bold text-[var(--color-primary)]">{googleReviewSummary.averageRating.toFixed(1).replace(".", ",")}</div>
+                  <div className="text-sm text-[var(--color-muted)]">Op Google ({googleReviewSummary.totalReviewCount} reviews)</div>
                 </div>
                 <div className="text-center p-4 bg-[var(--color-bg)] rounded-xl border border-[var(--color-border)]">
                   <div className="text-2xl font-bold text-[var(--color-primary)]">Vaste</div>
