@@ -5,6 +5,8 @@ import { Send, CheckCircle, AlertCircle } from "lucide-react";
 import { contactSubjects, contactSubjectLabels, type ContactSubject } from "@/lib/contact-subjects";
 import { trackSuccessfulContact } from "@/lib/contact-analytics";
 
+import { trackQuoteRequest } from "@/lib/openai-ads";
+
 export default function ContactForm({ initialSubject = "", initialPackage, sourcePage = "/contact" }: {
   initialSubject?: ContactSubject | "";
   initialPackage?: { id: string; name: string; subject: ContactSubject; priceLabel: string };
@@ -31,6 +33,7 @@ export default function ContactForm({ initialSubject = "", initialPackage, sourc
     setIsSubmitting(true);
     setError("");
     
+    let delivered = false;
     try {
       const response = await fetch("/api/contact", {
         method: "POST",
@@ -49,7 +52,9 @@ export default function ContactForm({ initialSubject = "", initialPackage, sourc
       const data = await response.json();
 
       if (response.ok && data.success === true) {
+        delivered = true;
         setIsSubmitted(true);
+        trackQuoteRequest();
         trackSuccessfulContact(formData.subject, selectedPackage?.id);
       } else {
         setError(data.error || "Er is iets misgegaan. Probeer het opnieuw.");
@@ -57,7 +62,7 @@ export default function ContactForm({ initialSubject = "", initialPackage, sourc
     } catch (err) {
       setError("Er is iets misgegaan. Probeer het later opnieuw.");
     } finally {
-      sending.current = false;
+      sending.current = delivered;
       setIsSubmitting(false);
     }
   };
@@ -86,6 +91,7 @@ export default function ContactForm({ initialSubject = "", initialPackage, sourc
         </p>
         <button
           onClick={() => {
+            sending.current = false;
             setIsSubmitted(false);
             setSelectedPackage(undefined);
             setFormData({

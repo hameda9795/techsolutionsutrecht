@@ -65,8 +65,15 @@ export default function PrivacyPage() {
               Wij gebruiken noodzakelijke cookies om uw cookievoorkeur te onthouden. Alleen
               als u daar toestemming voor geeft, laden wij Google Analytics en plaatsen wij
               analytische cookies om te begrijpen hoe onze website wordt gebruikt. U kunt uw
-              keuze op ieder moment wijzigen via de knop &quot;Cookie-instellingen&quot; linksonder
+              keuze op ieder moment wijzigen via de knop &quot;Cookie-instellingen&quot; onderaan
               op de website. Uw keuze wordt maximaal 180 dagen bewaard.
+            </p>
+
+            <p className="text-[var(--color-muted)] mb-6">
+              Als u advertentiemeting toestaat, gebruikt de OpenAI Pixel cookies om een verzonden
+              aanvraag aan een ChatGPT-advertentie te koppelen. De pixel kan contactgegevens zoals
+              uw e-mailadres in de browser hashen en de hash met de conversie naar OpenAI sturen.
+              U kunt deze toestemming apart intrekken via Cookie-instellingen.
             </p>
 
             <h2 className="text-2xl font-bold text-[var(--color-ink)] mt-8 mb-4">
@@ -178,7 +185,7 @@ export default function PrivacyPage() {
             </p>
 
             <p className="text-[var(--color-muted)] text-sm mt-12">
-              Laatst bijgewerkt: 7 augustus 2026
+              Laatst bijgewerkt: 5 december 2026
             </p>
           </div>
         </div>

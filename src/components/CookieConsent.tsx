@@ -6,23 +6,25 @@ import { useEffect, useState } from "react";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import ContactActionTracker from "@/components/ContactActionTracker";
 
+import { adsConsentCookie, syncAdsConsent } from "@/lib/openai-ads";
+
 type ConsentChoice = "granted" | "denied";
 
 const CONSENT_COOKIE = "tsu_cookie_consent";
 const CONSENT_MAX_AGE = 60 * 60 * 24 * 180;
 
-function readConsentCookie(): ConsentChoice | null {
+function readConsentCookie(name = CONSENT_COOKIE): ConsentChoice | null {
   const value = document.cookie
     .split("; ")
-    .find((cookie) => cookie.startsWith(`${CONSENT_COOKIE}=`))
+    .find((cookie) => cookie.startsWith(`${name}=`))
     ?.split("=")[1];
 
   return value === "granted" || value === "denied" ? value : null;
 }
 
-function storeConsentCookie(choice: ConsentChoice) {
+function storeConsentCookie(choice: ConsentChoice, name = CONSENT_COOKIE) {
   const secureAttribute = window.location.protocol === "https:" ? "; Secure" : "";
-  document.cookie = `${CONSENT_COOKIE}=${choice}; Max-Age=${CONSENT_MAX_AGE}; Path=/; SameSite=Lax${secureAttribute}`;
+  document.cookie = `${name}=${choice}; Max-Age=${CONSENT_MAX_AGE}; Path=/; SameSite=Lax${secureAttribute}`;
 }
 
 function clearGoogleAnalyticsCookies() {
@@ -46,14 +48,26 @@ export default function CookieConsent() {
   const [hasLoadedPreference, setHasLoadedPreference] = useState(false);
   const [isPanelOpen, setIsPanelOpen] = useState(false);
 
+  const [analyticsSelected, setAnalyticsSelected] = useState(false);
+  const [adsSelected, setAdsSelected] = useState(false);
+
   useEffect(() => {
     const savedConsent = readConsentCookie();
     setConsent(savedConsent);
+    setAnalyticsSelected(savedConsent === "granted");
+    setAdsSelected(readConsentCookie(adsConsentCookie) === "granted");
+    syncAdsConsent();
+    window.addEventListener("focus", syncAdsConsent);
     setIsPanelOpen(savedConsent === null);
     setHasLoadedPreference(true);
+    return () => window.removeEventListener("focus", syncAdsConsent);
   }, []);
 
-  const saveChoice = (choice: ConsentChoice) => {
+  const saveChoice = (choice: ConsentChoice, ads: boolean) => {
+    storeConsentCookie(ads ? "granted" : "denied", adsConsentCookie);
+    setAnalyticsSelected(choice === "granted");
+    setAdsSelected(ads);
+    syncAdsConsent();
     storeConsentCookie(choice);
     setConsent(choice);
     setIsPanelOpen(false);
@@ -85,7 +99,7 @@ export default function CookieConsent() {
           className="fixed inset-x-0 bottom-0 z-50 bg-[var(--color-ink)] px-3 pb-[max(0.5rem,env(safe-area-inset-bottom))] pt-2 text-[var(--color-bg)] shadow-lg sm:inset-x-6 sm:bottom-6 sm:mx-auto sm:max-w-4xl sm:rounded-2xl sm:p-6"
           role="dialog"
         >
-          <div className="flex items-center gap-3 sm:flex-col sm:items-stretch sm:gap-5 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-col items-stretch gap-3 sm:flex-col sm:items-stretch sm:gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex min-w-0 max-w-2xl flex-1 items-start gap-4">
               <span
                 aria-hidden="true"
@@ -104,12 +118,7 @@ export default function CookieConsent() {
                   id="cookie-consent-description"
                   className="max-w-[68ch] text-xs leading-4 text-[color:color-mix(in_oklch,var(--color-bg)_78%,transparent)] sm:mt-1.5 sm:text-sm sm:leading-6"
                 >
-                  <span className="sm:hidden">Mogen we analytische cookies gebruiken? Zie ons{" "}</span>
-                  <span className="hidden sm:inline">
-                    We gebruiken alleen analytische cookies om te begrijpen hoe de website
-                    wordt gebruikt. Google Analytics start pas nadat u toestemming geeft.
-                    Lees meer in ons{" "}
-                  </span>
+                  Kies welke cookies u toestaat. Bij advertentiemeting kan OpenAI contactgegevens uit het formulier gehasht ontvangen. Lees ons{" "}
                   <Link
                     className="font-semibold text-[var(--color-bg)] underline decoration-[var(--color-primary-light)] underline-offset-4 hover:decoration-[var(--color-bg)]"
                     href="/privacy"
@@ -118,13 +127,17 @@ export default function CookieConsent() {
                   </Link>
                   .
                 </p>
+                <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
+                  <label><input type="checkbox" checked={analyticsSelected} onChange={e => setAnalyticsSelected(e.target.checked)} /> Google Analytics</label>
+                  <label><input type="checkbox" checked={adsSelected} onChange={e => setAdsSelected(e.target.checked)} /> Advertentiemeting (OpenAI)</label>
+                </div>
               </div>
             </div>
 
             <div className="flex shrink-0 gap-2">
               <button
                 className="min-h-11 rounded-lg px-3 py-2 text-[13px] font-semibold sm:px-5 sm:py-2.5 sm:text-sm text-[var(--color-bg)] outline-none ring-1 ring-inset ring-[color:color-mix(in_oklch,var(--color-bg)_35%,transparent)] transition-colors hover:bg-[color:color-mix(in_oklch,var(--color-bg)_10%,transparent)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary-light)]"
-                onClick={() => saveChoice("denied")}
+                onClick={() => saveChoice("denied", false)}
                 type="button"
               >
                 <span className="sm:hidden">Weigeren</span>
@@ -132,11 +145,10 @@ export default function CookieConsent() {
               </button>
               <button
                 className="min-h-11 rounded-lg bg-[var(--color-primary)] px-3 py-2 text-[13px] font-semibold sm:px-5 sm:py-2.5 sm:text-sm text-white outline-none transition-colors hover:bg-[var(--color-primary-dark)] focus-visible:ring-2 focus-visible:ring-[var(--color-primary-light)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-ink)]"
-                onClick={() => saveChoice("granted")}
+                onClick={() => saveChoice(analyticsSelected ? "granted" : "denied", adsSelected)}
                 type="button"
               >
-                <span className="sm:hidden">Accepteren</span>
-                <span className="hidden sm:inline">Analytics accepteren</span>
+                Keuze opslaan
               </button>
             </div>
           </div>
